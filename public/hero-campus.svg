@@ -1,0 +1,30 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1200" fill="#061A33"/>
+  <path d="M0 0h1200v1200H0z" fill="url(#paint0_linear)"/>
+  <path d="M120 222c182-86 393-96 612-30 178 54 304 154 378 300 73 145 71 295-7 450H120V222z" fill="url(#paint1_radial)" opacity=".9"/>
+  <rect x="148" y="210" width="904" height="538" rx="40" fill="#F8FBFF" opacity=".12"/>
+  <rect x="192" y="258" width="332" height="438" rx="34" fill="#F8FBFF" opacity=".18"/>
+  <rect x="556" y="258" width="452" height="190" rx="34" fill="#F8FBFF" opacity=".18"/>
+  <rect x="556" y="480" width="202" height="216" rx="34" fill="#F8FBFF" opacity=".16"/>
+  <rect x="792" y="480" width="216" height="216" rx="34" fill="#F8FBFF" opacity=".16"/>
+  <path d="M246 344h222M246 400h140M612 344h302M612 392h222M612 568h98M848 568h106" stroke="#F8FBFF" stroke-width="18" stroke-linecap="round" opacity=".36"/>
+  <circle cx="354" cy="585" r="66" fill="#25D6B6" opacity=".9"/>
+  <path d="M296 720c14-74 50-111 108-111s95 37 110 111H296z" fill="#0D7FE8"/>
+  <circle cx="693" cy="630" r="46" fill="#E9A93A"/>
+  <path d="M649 722c11-53 38-80 82-80 43 0 71 27 83 80H649z" fill="#F8FBFF" opacity=".78"/>
+  <circle cx="910" cy="620" r="46" fill="#0D7FE8"/>
+  <path d="M866 722c11-53 38-80 82-80 43 0 71 27 83 80H866z" fill="#25D6B6" opacity=".84"/>
+  <path d="M156 850h888" stroke="#F8FBFF" stroke-width="20" stroke-linecap="round" opacity=".18"/>
+  <path d="M220 930h760" stroke="#F8FBFF" stroke-width="16" stroke-linecap="round" opacity=".12"/>
+  <defs>
+    <linearGradient id="paint0_linear" x1="83" y1="91" x2="1063" y2="1069" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D7FE8" stop-opacity=".52"/>
+      <stop offset=".45" stop-color="#061A33" stop-opacity="0"/>
+      <stop offset="1" stop-color="#25D6B6" stop-opacity=".32"/>
+    </linearGradient>
+    <radialGradient id="paint1_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(824 238) rotate(127) scale(794 701)">
+      <stop stop-color="#F8FBFF" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#F8FBFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
